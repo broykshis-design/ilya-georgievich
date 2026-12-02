@@ -75,7 +75,7 @@
             display: none !important;
         }
 
-        /* --- Стили для страницы с подарком Telegram --- */
+        /* --- Стили для страницы с подарком --- */
         .yes-screen {
             display: flex;
             flex-direction: column;
@@ -148,7 +148,7 @@
             animation: roseRise 0.85s cubic-bezier(0.34, 1.56, 0.64, 1) 1.05s forwards;
         }
 
-        /* Коробка Telegram */
+        /* Коробка */
         .gift-box {
             position: relative;
             width: 120px;
@@ -168,18 +168,6 @@
             width: 24px;
             height: 100%;
             background: linear-gradient(180deg, #FFD700, #F59E0B);
-        }
-        .stars-badge {
-            position: relative;
-            z-index: 4;
-            background: rgba(0, 0, 0, 0.78);
-            color: #FFD700;
-            font-size: 13px;
-            font-weight: bold;
-            padding: 4px 10px;
-            border-radius: 20px;
-            border: 1px solid rgba(255, 215, 0, 0.5);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
         }
 
         /* Крышка коробки */
@@ -250,10 +238,10 @@
         </div>
     </div>
 
-    <!-- Экран при ответе "Да" с подарком Telegram -->
+    <!-- Экран при ответе "Да" с подарком -->
     <div id="page-yes" class="yes-screen hidden">
         <div class="top-banner">
-            <h1 class="fancy-title">✨ Это тебе ✨</h1>
+            <h1 class="fancy-title">Это тебе</h1>
             <p>Правильный выбор, оценка 10 в четверть</p>
         </div>
 
@@ -263,9 +251,7 @@
             <div class="gift-lid">
                 <div class="bow">🎀</div>
             </div>
-            <div class="gift-box">
-                <div class="stars-badge">⭐ 25</div>
-            </div>
+            <div class="gift-box"></div>
         </div>
     </div>
 
