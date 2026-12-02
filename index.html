@@ -4,6 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Важный вопрос</title>
+    <!-- Подключаем красивый рукописный шрифт -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
@@ -79,24 +83,32 @@
             gap: 35px;
         }
         .top-banner {
-            background: rgba(0, 0, 0, 0.88);
-            backdrop-filter: blur(4px);
-            padding: 16px 32px;
-            border-radius: 14px;
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
-            animation: fadeInDown 0.5s ease forwards;
+            background: rgba(12, 12, 16, 0.9);
+            backdrop-filter: blur(6px);
+            padding: 18px 42px;
+            border-radius: 18px;
+            border: 1.5px solid rgba(255, 215, 0, 0.45);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 215, 0, 0.15);
+            animation: fadeInDown 0.6s ease forwards;
         }
-        .top-banner h1 {
-            font-size: 26px;
-            margin: 0 0 6px 0;
-            color: #ffffff;
+        /* Красивая рукописная надпись с золотисто-розовым градиентом */
+        .fancy-title {
+            font-family: 'Caveat', cursive;
+            font-size: 46px;
+            line-height: 1.1;
+            margin: 0 0 8px 0;
+            background: linear-gradient(135deg, #FFF3B0 0%, #FFD700 45%, #FF8DA1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 2px 10px rgba(255, 215, 0, 0.35));
+            letter-spacing: 1px;
         }
         .top-banner p {
             font-size: 16px;
             margin: 0;
             color: #4ade80;
-            font-weight: bold;
+            font-weight: 600;
+            letter-spacing: 0.3px;
         }
 
         /* Сцена подарка */
@@ -136,7 +148,7 @@
             animation: roseRise 0.85s cubic-bezier(0.34, 1.56, 0.64, 1) 1.05s forwards;
         }
 
-        /* Коробка Telegram (градиент в стиле TG) */
+        /* Коробка Telegram */
         .gift-box {
             position: relative;
             width: 120px;
@@ -150,7 +162,6 @@
             align-items: center;
             animation: boxShake 0.6s ease 0.45s;
         }
-        /* Вертикальная золотая лента */
         .gift-box::before {
             content: '';
             position: absolute;
@@ -158,7 +169,6 @@
             height: 100%;
             background: linear-gradient(180deg, #FFD700, #F59E0B);
         }
-        /* Значок цены 25 звезд */
         .stars-badge {
             position: relative;
             z-index: 4;
@@ -192,7 +202,6 @@
             height: 100%;
             background: #FFD700;
         }
-        /* Бантик сверху */
         .bow {
             position: absolute;
             top: -16px;
@@ -244,7 +253,7 @@
     <!-- Экран при ответе "Да" с подарком Telegram -->
     <div id="page-yes" class="yes-screen hidden">
         <div class="top-banner">
-            <h1>Это тебе</h1>
+            <h1 class="fancy-title">✨ Это тебе ✨</h1>
             <p>Правильный выбор, оценка 10 в четверть</p>
         </div>
 
