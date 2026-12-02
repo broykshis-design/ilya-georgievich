@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Важный вопрос</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            background-image: url('bg.jpg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(4px);
+            padding: 40px 60px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            max-width: 90%;
+        }
+        h1 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #222;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        button {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.1s ease;
+        }
+        button:active {
+            transform: scale(0.95);
+        }
+        .btn-yes {
+            background-color: #28a745;
+        }
+        .btn-yes:hover {
+            background-color: #218838;
+        }
+        .btn-no {
+            background-color: #dc3545;
+        }
+        .btn-no:hover {
+            background-color: #c82333;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page-main" class="container">
+        <h1>Ты уважаешь Илью Георгиевича?</h1>
+        <div class="buttons">
+            <button class="btn-yes" onclick="showResult('yes')">Да</button>
+            <button class="btn-no" onclick="showResult('no')">Нет</button>
+        </div>
+    </div>
+
+    <div id="page-yes" class="container hidden">
+        <h1 style="color: #28a745;">Правильный выбор, оценка 10 в четверть</h1>
+    </div>
+
+    <div id="page-no" class="container hidden">
+        <h1 style="color: #dc3545;">Зря, оценка 2 за четверть</h1>
+    </div>
+
+    <script>
+        function showResult(answer) {
+            document.getElementById('page-main').classList.add('hidden');
+            if (answer === 'yes') {
+                document.getElementById('page-yes').classList.remove('hidden');
+            } else {
+                document.getElementById('page-no').classList.remove('hidden');
+            }
+        }
+    </script>
+
+</body>
+</html>
