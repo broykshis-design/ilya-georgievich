@@ -18,6 +18,7 @@
             background-position: center;
             background-repeat: no-repeat;
         }
+        /* Стиль для главного белого прямоугольника */
         .container {
             background: rgba(255, 255, 255, 0.88);
             backdrop-filter: blur(4px);
@@ -25,6 +26,16 @@
             border-radius: 15px;
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
             max-width: 90%;
+        }
+        /* Новый стиль: черный и компактный прямоугольник для ответов */
+        .container-result {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 20px 35px;
+            border-radius: 12px;
+        }
+        .container-result h1 {
+            font-size: 24px;
+            margin: 0;
         }
         h1 {
             font-size: 32px;
@@ -76,12 +87,12 @@
         </div>
     </div>
 
-    <div id="page-yes" class="container hidden">
-        <h1 style="color: #28a745;">Правильный выбор, оценка 10 в четверть</h1>
+    <div id="page-yes" class="container container-result hidden">
+        <h1 style="color: #4ade80;">Правильный выбор, оценка 10 в четверть</h1>
     </div>
 
-    <div id="page-no" class="container hidden">
-        <h1 style="color: #dc3545;">Зря, оценка 2 за четверть</h1>
+    <div id="page-no" class="container container-result hidden">
+        <h1 style="color: #f87171;">Зря, оценка 2 за четверть</h1>
     </div>
 
     <script>
